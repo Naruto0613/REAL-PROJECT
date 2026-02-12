@@ -1,0 +1,439 @@
+@import url(./style/about-us.css);
+
+:root {
+  --background: #f5f0ef;
+  --box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  --color: rgb(255, 145, 0);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+#home {
+  width: 100%;
+  height: 100vh;
+  background-image: url(./not-images/uhh);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* --------------------------------------------------Header----------------------------------- */
+
+.header-container {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 76px;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  gap: 280px;
+  transition: 0.9s ease all;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+}
+
+.header-container.active {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 76px;
+  z-index: 100;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  gap: 280px;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+}
+
+.a-logos {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.company-logo {
+  position: absolute;
+  left: -100px;
+  height: 55px;
+  cursor: pointer;
+}
+
+.company-logo-words {
+  position: absolute;
+  left: -30px;
+  bottom: -20px;
+  height: 30px;
+  cursor: pointer;
+  filter: brightness(100%);
+  transition: 0.9s ease all;
+}
+
+.company-logo-words.active {
+  position: absolute;
+  left: -30px;
+  bottom: -20px;
+  height: 30px;
+  cursor: pointer;
+  filter: brightness(0%);
+}
+
+.menu {
+  margin-left: 150px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.menu-a {
+  all: unset;
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.9s ease all;
+}
+
+.menu-a.active {
+  all: unset;
+  color: rgb(0, 0, 0);
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.contact-icons {
+  display: flex;
+  gap: 50px;
+}
+
+.contact-me {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  transition: 0.9s ease all;
+}
+
+.contact-me.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: rgb(0, 0, 0);
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.facebook {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+  transition: 0.9s ease all;
+}
+
+.facebook.active {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0);
+}
+
+.google {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+  transition: 0.9s ease all;
+}
+
+.google.active {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0);
+}
+
+/* -----------------------------------------Dropdown---------------------------------------------- */
+
+.nav-item {
+  position: relative;
+  color: rgb(255, 255, 255);
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.9s ease all;
+}
+
+.nav-item.active {
+  position: relative;
+  color: rgb(0, 0, 0);
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: -100px;
+  width: 400px;
+  height: 150px;
+  display: none;
+  background: #ffffff;
+  box-shadow: rgb(255, 255, 255) 30px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  padding-right: 60px;
+}
+
+.dropdown-square {
+  width: 300px;
+  height: 150px;
+  background-color: rgb(0, 136, 255);
+}
+
+.dropdown .dropdown-a {
+  color: black;
+}
+
+.nav-item:hover .dropdown {
+  display: block;
+}
+
+/* ----------------------------------------------------home--------------------------------------------------------- */
+
+.home-header {
+  width: 100%;
+  height: 950px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.home-header-h1 {
+  margin: 0;
+  text-align: center;
+  width: 750px;
+  font-size: 60px;
+  color: white;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.home-introduction {
+  text-align: center;
+  margin-bottom: 30px;
+  width: 580px;
+  color: rgb(190, 190, 190);
+  font-weight: 400;
+  margin: 10px;
+}
+
+.Book-a-demo {
+  all: unset;
+  border-radius: 2px;
+  width: 170px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: black;
+  background-color: white;
+  transition: 0.5s ease all;
+}
+
+.Book-a-demo:hover {
+  background-color: rgb(204, 204, 204);
+}
+
+/* -------------------------------------About-Us------------------------ */
+
+#About-Us {
+  margin: 80px;
+}
+
+.About-Us-Container {
+  width: 100%;
+  display: flex;
+  font-family: "Poppins", sans-serif;
+}
+
+.About-Us-Child-Container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.About-Us-Span-Container {
+  display: flex;
+  flex-direction: column;
+}
+
+.About-Us-Orange-Span {
+  color: rgb(255, 145, 0);
+  font-size: 17px;
+}
+
+.About-Us-Header-Span {
+  font-size: 50px;
+  font-weight: 500;
+}
+
+.About-Us-Introduction-Span {
+  width: 700px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.checked-container {
+  display: flex;
+  gap: 70px;
+  margin-bottom: 20px;
+}
+
+.check {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  pointer-events: none;
+}
+
+.check span {
+  font-weight: bold;
+}
+
+.checked-container {
+  display: flex;
+}
+
+.check-img {
+  height: 25px;
+}
+
+.About-Us-Images-Container {
+  position: relative;
+}
+
+.imgs-1 {
+  position: absolute;
+  width: 400px;
+  top: -100px;
+  right: -1000px;
+  border-radius: 10px;
+}
+
+.imgs-2 {
+  position: absolute;
+  width: 400px;
+  top: -10px;
+  right: -500px;
+  border-radius: 10px;
+}
+
+.imgs-3 {
+  position: absolute;
+  width: 400px;
+  top: 150px;
+  left: 550px;
+  border-radius: 10px;
+}
+
+.About-Us-a {
+  all: unset;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  height: 25px;
+  padding: 10px;
+  font-size: 13px;
+  color: white;
+  background-color: var(--color);
+}
+
+/* ---------------------------------------------------------Our-Services----------------------------------------- */
+
+.Our-Services-Container {
+  position: relative;
+  width: 100%;
+  height: 530px;
+  background-image: url(./not-images/bg1.jpg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.Our-Services-Orange-Span {
+  color: var(--color);
+  font-size: 17px;
+}
+
+.Our-Services-Header-Span {
+  font-size: 50px;
+  font-weight: 500;
+  color: white;
+}
+
+.Our-Services-Kinds {
+  position: absolute;
+  bottom: -160px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.Kinds {
+  width: 300px;
+  height: 264px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  box-shadow: var(--box-shadow);
+  background-color: white;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.Kinds-Header-Spans {
+  font-weight: 600;
+  font-size: 25px;
+  transition: 0.3s ease;
+}
+
+.Kinds-Intro-Spans {
+  font-size: 12px;
+  width: 250px;
+  color: gray;
+  transition: 0.3s ease;
+}
+
+.Kinds:hover {
+  background-color: var(--color);
+  transform: translateY(-20px);
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.2);
+}
+
+.Kinds:hover .Kinds-Header-Spans,
+.Kinds:hover .Kinds-Intro-Spans {
+  color: white;
+}
+
+.Kinds:hover .Our-Services-Icons {
+  filter: brightness(0) invert(1);
+}
